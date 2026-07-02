@@ -5,7 +5,11 @@
 Using real-time object detection and tracking, YOLO26 can monitor pedestrians, cyclists, and vehicles around crosswalks to help create safer urban streets. Instantly detect risky situations, improve traffic awareness, and support faster safety responses through computer vision-based traffic monitoring.
 
 
-https://github.com/user-attachments/assets/e04ff26f-41f3-419e-8227-981063bf2c4a
+
+
+https://github.com/user-attachments/assets/f5174ef7-ef16-4484-8c12-daba2b0f99f5
+
+
 
 How can YOLO11 be applied in road safety#
 By automating road monitoring and enhancing detection capabilities, let’s explore some of the key ways YOLO11 can contribute to safer road conditions.
